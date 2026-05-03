@@ -1,6 +1,6 @@
-# Arcane Coder 777 | Full Stack Engineer
+# Arcane Coder 777 | Software Engineer
 
-👋 Hi, I'm Fabian Rosales — a Full Stack Developer with over 13 years of experience,  
+👋 Hi, I'm Fabian Rosales — a Software Engineer with over 13 years of experience,  
 based in Costa Rica and passionate about building modern, scalable software.
 
 I go by **Arcane Coder 777** as my professional brand and creative identity,  
