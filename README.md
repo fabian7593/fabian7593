@@ -18,7 +18,7 @@ production software for banking, fintech, healthcare, government and streaming.
 
 I take products **from zero to production**: the spec comes first, AI agents build under my direction, I review every
 change, and security is checked at every step, not at the end. I publish my open-source and creative work as
-**Arcane Coder 777**.
+**Arcane Coder**.
 
 - 🏗️ Building **[Tenshi](#-tenshi--the-open-source-ai-saas-framework)**, an open-source AI SaaS framework: backend, frontend and docs site
 - 📺 Running **[Vortex](https://www.vortexvip.org/)**, my white-label streaming SaaS, in production since 2024: 4 apps, 534 API routes
