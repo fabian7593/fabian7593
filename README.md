@@ -27,10 +27,18 @@ change, and security is checked at every step, not at the end. I publish my open
 
 ---
 
-## <img src="assets/tenshi-logo.jpg" height="28" alt=""> Tenshi — the open-source AI SaaS framework
+## ⚡ Tenshi — the open-source AI SaaS framework
 
-Everything a serious SaaS needs, so you only write the business rules. A **modular monolith**: each module is turned on
-or off in the configuration and talks through events and queues, so any of them can later become a microservice.
+<img src="assets/tenshi-logo.jpg" align="right" width="220" alt="Tenshi logo">
+
+Everything a serious SaaS needs, so you only write the business rules.
+
+A **modular monolith**: each module is turned on or off in the configuration and talks through events and queues, so
+any of them can later become a microservice.
+
+Three repositories, one product, all open source under Apache-2.0.
+
+<br clear="right">
 
 | Repository | What it is | Built with |
 | --- | --- | --- |
@@ -38,20 +46,20 @@ or off in the configuration and talks through events and queues, so any of them 
 | **[Tenshi-Frontend](https://github.com/fabian7593/Tenshi-Frontend)** | The app. It asks the backend what it offers and shows only that. Backend-for-frontend with sealed `httpOnly` cookies, a strict CSP and no secret in the browser. Sign-in with 2FA, users, roles, audit log, three templates, five languages and an installer. | Next.js 16 · React 19 · Tailwind · Playwright |
 | **[Tenshi-Website](https://github.com/fabian7593/Tenshi-Website)** | The product and docs site: the docs of both repositories, the course, the roadmap and the videos, exported as a static site. | Next.js · Fumadocs |
 
-<sub>Apache-2.0 · spec first, then code · CI on Node.js 22, 24 and 26 · Tenshi v1 is the backend Vitalink and Vortex run on.</sub>
+<sub>Spec first, then code · CI on Node.js 22, 24 and 26 · Tenshi v1 is the backend Vitalink and Vortex run on.</sub>
 
 ---
 
 ## 🚀 More of my work
 
-| | Project | |
-| --- | --- | --- |
-| 📺 | **[Vortex](https://www.vortexvip.org/)** — white-label streaming SaaS. Four apps (API, admin console, sign-up web app and a native app for Android TV, Fire TV, phone and tablet); one store-approved app that takes on each client's brand; load balancers that scale out. Designed, built and run by me. | ![Private code](https://img.shields.io/badge/code-private-555?style=flat-square) |
-| <img src="assets/wizard-logo.jpg" width="56" alt=""> | **[Wizard Player](https://github.com/fabian7593/Wizard-Player)** — a VLC-powered video player for Android in one Jetpack Compose function. Made for the TV remote and for touch: audio and subtitle panels, continue watching, picture-in-picture, survives bad networks. It's the player inside Vortex. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| 🎬 | **[Cinematic Helper](https://github.com/fabian7593/cinematic-helper)** — an interactive guide to AI video production: a prompt generator that keeps characters and locations consistent, plus a 3D camera lab. Spanish, English and Portuguese. **[Open it →](https://fabian7593.github.io/cinematic-helper/)** | ![Live](https://img.shields.io/badge/live-site-2ea44f?style=flat-square) |
-| 🇨🇷 | **[CRTaxes](https://github.com/fabian7593/CRTaxes2026)** — a tax calculator for independent workers in Costa Rica: social security, income tax and VAT, with live exchange rates and the law behind each number. **[Open it →](https://crtaxes.vercel.app)** | ![Live](https://img.shields.io/badge/live-site-2ea44f?style=flat-square) |
-| <img src="assets/magicalcamera-logo.jpg" width="56" alt=""> | **[MagicalCamera](https://github.com/fabian7593/MagicalCamera)** — an Android camera library in Java that reached 339 stars and 90 forks with no paid promotion, listed on Android Arsenal. Deprecated today: for new apps I recommend CameraX. | ![Stars](https://img.shields.io/github/stars/fabian7593/MagicalCamera?style=flat-square) |
-| 🌐 | **[My portfolio](https://github.com/fabian7593/fabian7593.github.io)** — plain HTML, CSS and JavaScript with a three.js scene. No framework and no build step, on purpose. | ![Live](https://img.shields.io/badge/live-site-2ea44f?style=flat-square) |
+| Project | What it is |
+| --- | --- |
+| 📺 **[Vortex](https://www.vortexvip.org/)**<br>![Private code](https://img.shields.io/badge/code-private-555?style=flat-square) | White-label streaming SaaS. Four apps (API, admin console, sign-up web app and a native app for Android TV, Fire TV, phone and tablet); one store-approved app that takes on each client's brand; load balancers that scale out. Designed, built and run by me. |
+| 🎞️ **[Wizard Player](https://github.com/fabian7593/Wizard-Player)**<br>![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | A VLC-powered video player for Android in one Jetpack Compose function. Made for the TV remote and for touch: audio and subtitle panels, continue watching, picture-in-picture, and it survives bad networks. It's the player inside Vortex. |
+| 🎬 **[Cinematic Helper](https://github.com/fabian7593/cinematic-helper)**<br>[![Live](https://img.shields.io/badge/open-live_site-2ea44f?style=flat-square)](https://fabian7593.github.io/cinematic-helper/) | An interactive guide to AI video production: a prompt generator that keeps characters and locations consistent, plus a 3D camera lab. Spanish, English and Portuguese. |
+| 🇨🇷 **[CRTaxes](https://github.com/fabian7593/CRTaxes2026)**<br>[![Live](https://img.shields.io/badge/open-live_site-2ea44f?style=flat-square)](https://crtaxes.vercel.app) | A tax calculator for independent workers in Costa Rica: social security, income tax and VAT, with live exchange rates and the law behind each number. |
+| 📷 **[MagicalCamera](https://github.com/fabian7593/MagicalCamera)**<br>![Stars](https://img.shields.io/github/stars/fabian7593/MagicalCamera?style=flat-square) | An Android camera library in Java that reached 339 stars and 90 forks with no paid promotion, listed on Android Arsenal. Deprecated today: for new apps I recommend CameraX. |
+| 🌐 **[This portfolio](https://github.com/fabian7593/fabian7593.github.io)**<br>[![Live](https://img.shields.io/badge/open-live_site-2ea44f?style=flat-square)](https://fabian7593.github.io/) | Plain HTML, CSS and JavaScript with a three.js scene. No framework and no build step, on purpose. |
 
 ---
 
