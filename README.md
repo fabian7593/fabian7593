@@ -38,13 +38,15 @@ any of them can later become a microservice.
 
 Three repositories, one product, all open source under Apache-2.0.
 
+🌐 **[Website and docs →](https://fabian7593.github.io/Tenshi-Website/)**
+
 <br clear="right">
 
 | Repository | What it is | Built with |
 | --- | --- | --- |
 | **[Tenshi-Backend](https://github.com/fabian7593/Tenshi-Backend)** | The API. 20+ modules: auth with 2FA and OAuth, roles, multi-tenant organizations, plans, payments (Stripe, PayPal, Tilopay), AI credits, queues, cron and files. AI built in: resumable agents, RAG with mandatory citations, MCP server and client, versioned prompts with evals and guardrails for the OWASP LLM Top 10. A generator writes a whole module from a JSON spec. | TypeScript · Express 5 · TypeORM · MariaDB/MySQL · Redis |
 | **[Tenshi-Frontend](https://github.com/fabian7593/Tenshi-Frontend)** | The app. It asks the backend what it offers and shows only that. Backend-for-frontend with sealed `httpOnly` cookies, a strict CSP and no secret in the browser. Sign-in with 2FA, users, roles, audit log, three templates, five languages and an installer. | Next.js 16 · React 19 · Tailwind · Playwright |
-| **[Tenshi-Website](https://github.com/fabian7593/Tenshi-Website)** | The product and docs site: the docs of both repositories, the course, the roadmap and the videos, exported as a static site. | Next.js · Fumadocs |
+| **[Tenshi-Website](https://github.com/fabian7593/Tenshi-Website)** | The product and docs site: the docs of both repositories, the course, the roadmap and the videos, exported as a static site. **[Open it ↗](https://fabian7593.github.io/Tenshi-Website/)** | Next.js · Fumadocs |
 
 <sub>Spec first, then code · CI on Node.js 22, 24 and 26 · Tenshi v1 is the backend Vitalink and Vortex run on.</sub>
 
